@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Transforme sua audiência em receita com o Método CAD — o sistema validado por 50.000+ alunos para criar, lançar e escalar infoprodutos do zero.">
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Método CAD — Transforme Audiência em Dinheiro">
+  <meta property="og:description" content="O método validado por 50.000+ alunos para criar, lançar e escalar infoprodutos do zero.">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta property="og:url" content="https://seudominio.com.br/">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Método CAD — Transforme Audiência em Dinheiro">
+  <meta name="twitter:description" content="O método validado por 50.000+ alunos para criar, lançar e escalar infoprodutos do zero.">
+
+  <title>Método CAD — Transforme Audiência em Dinheiro Mesmo com Zero Seguidores</title>
+
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/inter-variable.woff2">
+
+  <!-- Critical CSS Inline (Above-the-fold only) -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-blue-50: oklch(0.97 0.02 250); --color-blue-100: oklch(0.93 0.04 250);
+      --color-blue-500: oklch(0.52 0.19 250); --color-blue-600: oklch(0.45 0.20 250);
+      --color-blue-700: oklch(0.38 0.18 250); --color-amber-500: oklch(0.65 0.22 85);
+      --color-amber-600: oklch(0.55 0.20 85); --color-neutral-0: #ffffff;
+      --color-neutral-50: oklch(0.985 0.005 250); --color-neutral-100: oklch(0.96 0.01 250);
+      --color-neutral-200: oklch(0.92 0.015 250); --color-neutral-300: oklch(0.86 0.02 250);
+      --color-neutral-400: oklch(0.72 0.02 250); --color-neutral-500: oklch(0.58 0.02 250);
+      --color-neutral-600: oklch(0.45 0.02 250); --color-neutral-700: oklch(0.35 0.02 250);
+      --color-neutral-800: oklch(0.25 0.02 250); --color-neutral-900: oklch(0.18 0.02 250);
+      --color-neutral-950: oklch(0.12 0.01 250);
+      --color-primary: var(--color-blue-600); --color-primary-hover: var(--color-blue-700);
+      --color-accent: var(--color-amber-500); --color-accent-hover: var(--color-amber-600);
+      --color-bg: var(--color-neutral-0); --color-bg-secondary: var(--color-neutral-50);
+      --color-text-primary: var(--color-neutral-900); --color-text-secondary: var(--color-neutral-600);
+      --color-text-tertiary: var(--color-neutral-400); --color-border: var(--color-neutral-200);
+      --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
+      --text-base: 1rem; --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.5rem;
+      --text-3xl: 1.875rem; --text-4xl: 2.25rem; --text-5xl: 3rem; --text-6xl: 3.75rem;
+      --leading-tight: 1.1; --leading-normal: 1.5; --leading-relaxed: 1.625;
+      --font-normal: 400; --font-medium: 500; --font-semibold: 600; --font-bold: 700; --font-extrabold: 800;
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+      --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem;
+      --space-12: 3rem; --space-16: 4rem; --space-20: 5rem;
+      --radius-md: 0.375rem; --radius-lg: 0.5rem; --radius-xl: 0.75rem; --radius-full: 9999px;
+      --shadow-1: 0 1px 2px 0 oklch(0.2 0.02 250 / 0.05);
+      --shadow-2: 0 4px 6px -1px oklch(0.2 0.02 250 / 0.07), 0 2px 4px -2px oklch(0.2 0.02 250 / 0.04);
+      --shadow-3: 0 10px 15px -3px oklch(0.2 0.02 250 / 0.08), 0 4px 6px -4px oklch(0.2 0.02 250 / 0.05);
+      --transition-fast: 150ms cubic-bezier(0, 0, 0.2, 1);
+      --container-max: 1200px;
+    }
+    @font-face { font-family: 'Inter Variable'; src: url('/fonts/inter-variable.woff2') format('woff2-variations'); font-weight: 100 900; font-display: swap; }
+    html { font-family: var(--font-sans); font-size: 16px; line-height: var(--leading-normal); -webkit-font-smoothing: antialiased; }
+    body { background: var(--color-bg); color: var(--color-text-primary); }
+    .container { width: 100%; max-width: var(--container-max); margin: 0 auto; padding: 0 var(--space-6); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); font-family: inherit; font-weight: var(--font-semibold); text-decoration: none; white-space: nowrap; border: 2px solid transparent; border-radius: var(--radius-md); cursor: pointer; transition: all var(--transition-fast); user-select: none; }
+    .btn:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--color-blue-100); }
+    .btn-lg { padding: var(--space-3) var(--space-7); font-size: var(--text-base); }
+    .btn-xl { padding: var(--space-4) var(--space-10); font-size: var(--text-lg); }
+    .btn-block { width: 100%; }
+    .btn-primary { background: var(--color-primary); color: var(--color-neutral-0); border-color: var(--color-primary); box-shadow: var(--shadow-2); }
+    .btn-primary:hover { background: var(--color-primary-hover); border-color: var(--color-primary-hover); box-shadow: var(--shadow-3); transform: translateY(-1px); }
+    .btn-secondary { background: transparent; color: var(--color-primary); border-color: var(--color-primary); }
+    .btn-secondary:hover { background: var(--color-blue-50); }
+    .btn-accent { background: var(--color-accent); color: var(--color-neutral-0); border-color: var(--color-accent); box-shadow: var(--shadow-2); }
+    .btn-accent:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); transform: translateY(-1px); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  </style>
+
+  <!-- Full CSS (Load async) -->
+  <link rel="preload" as="style" href="/css/main.css" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/css/main.css"></noscript>
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Hero Section -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge" aria-label="Reconhecimento">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Método validado por 50.000+ alunos no Brasil</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-headline">
+          Como <span class="highlight">Transformar Audiência em Dinheiro</span>
+          Mesmo Que Você Tenha <span class="strike">Poucos Seguidores</span>
+          <span class="correction">Zero Seguidores</span>
+        </h1>
+
+        <p class="hero-subheadline">
+          O método <strong>CAD (Criar, Atrair, Duplicar)</strong> validado por <strong>50.000+ alunos</strong>
+          para criar, lançar e escalar infoprodutos do zero — sem precisar ser "influenciador".
+        </p>
+
+        <div class="hero-proof" role="list" aria-label="Resultados comprovados">
+          <div class="hero-proof-item" role="listitem">
+            <div class="hero-proof-number" data-count="50000">50.000+</div>
+            <div class="hero-proof-label">Alunos transformados</div>
+          </div>
+          <div class="hero-proof-item" role="listitem">
+            <div class="hero-proof-number" data-count="1000000000">R$ 1B+</div>
+            <div class="hero-proof-label">Em faturamento de alunos</div>
+          </div>
+          <div class="hero-proof-item" role="listitem">
+            <div class="hero-proof-number">7</div>
+            <div class="hero-proof-label">Dias para 1ª venda</div>
+          </div>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#formulario" class="btn btn-primary btn-xl btn-block" data-cta="hero-primary">
+            <span class="btn-text">QUERO TRANSFORMAR AUDIÊNCIA EM DINHEIRO</span>
+            <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#como-funciona" class="btn btn-secondary btn-lg btn-block" data-cta="hero-secondary">Ver como funciona</a>
+        </div>
+
+        <p class="hero-guarantee" aria-label="Garantias">
+          <span class="hero-guarantee-item" aria-label="Acesso imediato">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Acesso imediato
+          </span>
+          <span class="hero-guarantee-item" aria-label="Garantia de 7 dias">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            7 dias de garantia
+          </span>
+          <span class="hero-guarantee-item" aria-label="Funciona no celular">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18v-2"/></svg>
+            Funciona no celular
+          </span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Authority Section -->
+  <section class="section authority-section" aria-labelledby="authority-title">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-badge">AUTORIDADE COMPROVADA</span>
+        <h2 id="authority-title" class="section-title">Por que confiar no <span class="highlight">Método CAD</span>?</h2>
+        <p class="section-subtitle">Não é teoria. É resultado de quem construiu do zero e ensina o caminho exato.</p>
+      </header>
+
+      <div class="authority-grid" style="display: grid; grid-template-columns: 1fr; gap: var(--space-8);">
+        <div class="authority-main card card-elevated" style="padding: var(--space-8);">
+          <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-4);">
+            <div class="authority-image" style="position: relative; width: 120px; height: 120px; border-radius: var(--radius-full); background: var(--color-primary-light); display: flex; align-items: center; justify-content: center; font-size: 3rem; color: var(--color-primary);">👤</div>
+            <div class="authority-badges" style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2);">
+              <span class="badge badge-primary">📱 70M+ views/mês</span>
+              <span class="badge badge-primary">📺 BBC, G1, InfoMoney</span>
+              <span class="badge badge-accent">🏆 Top 1 Hotmart</span>
+            </div>
+            <div style="max-width: 600px;">
+              <h3 style="font-size: var(--text-2xl); font-weight: var(--font-bold);">De office-boy a ecossistema de R$ 193M+</h3>
+              <p class="text-secondary" style="margin-top: var(--space-3); line-height: var(--leading-relaxed);">Criador do método CAD (Criar, Atrair, Duplicar) que já gerou <strong>R$ 1B+ em lançamentos de alunos</strong>. A mesma estrutura que uso nos meus negócios, adaptada pra quem está começando do zero.</p>
+            </div>
+            <div class="media-logos" style="display: flex; justify-content: center; gap: var(--space-6); margin-top: var(--space-6); opacity: 0.6;">
+              <span style="font-weight: var(--font-bold); color: var(--color-text-tertiary);">BBC</span>
+              <span style="font-weight: var(--font-bold); color: var(--color-text-tertiary);">G1</span>
+              <span style="font-weight: var(--font-bold); color: var(--color-text-tertiary);">InfoMoney</span>
+              <span style="font-weight: var(--font-bold); color: var(--color-primary);">Hotmart Top 1</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="authority-proof-cards" style="display: grid; grid-template-columns: 1fr; gap: var(--space-4);">
+          <article class="proof-card card card-hover" style="padding: var(--space-6);">
+            <div style="display: flex; align-items: flex-start; gap: var(--space-3);">
+              <div class="proof-avatar" style="width: 48px; height: 48px; border-radius: var(--radius-full); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: var(--font-bold); flex-shrink: 0;">JS</div>
+              <div>
+                <p class="proof-text" style="font-size: var(--text-sm); line-height: var(--leading-relaxed); margin-bottom: var(--space-2);">"Saí de R$ 2.000/mês para R$ 150.000 em 90 dias seguindo o passo a passo. Nunca tinha vendido nada online."</p>
+                <cite class="proof-author" style="font-size: var(--text-xs); color: var(--color-text-tertiary);">— João S., Aluno CAD • Nicho: Finanças</cite>
+              </div>
+            </div>
+          </article>
+          <article class="proof-card card card-hover" style="padding: var(--space-6);">
+            <div style="display: flex; align-items: flex-start; gap: var(--space-3);">
+              <div class="proof-avatar" style="width: 48px; height: 48px; border-radius: var(--radius-full); background: var(--color-accent-light); color: var(--color-amber-700); display: flex; align-items: center; justify-content: center; font-weight: var(--font-bold); flex-shrink: 0;">ML</div>
+              <div>
+                <p class="proof-text" style="font-size: var(--text-sm); line-height: var(--leading-relaxed); margin-bottom: var(--space-2);">"Primeiro lançamento: R$ 84.000 em 7 dias. O método me deu o roteiro exato — só executei."</p>
+                <cite class="proof-author" style="font-size: var(--text-xs); color: var(--color-text-tertiary);">— Maria L., Aluna Fórmula • Nicho: Emagrecimento</cite>
+              </div>
+            </div>
+          </article>
+          <article class="proof-card card card-hover" style="padding: var(--space-6);">
+            <div style="display: flex; align-items: flex-start; gap: var(--space-3);">
+              <div class="proof-avatar" style="width: 48px; height: 48px; border-radius: var(--radius-full); background: var(--color-success-light); color: var(--color-success); display: flex; align-items: center; justify-content: center; font-weight: var(--font-bold); flex-shrink: 0;">PK</div>
+              <div>
+                <p class="proof-text" style="font-size: var(--text-sm); line-height: var(--leading-relaxed); margin-bottom: var(--space-2);">"A comunidade me fez economizar 2 anos de erro. Parceiros de lançamento, dúvidas respondidas, networking real."</p>
+                <cite class="proof-author" style="font-size: var(--text-xs); color: var(--color-text-tertiary);">— Pedro K., Comunidade Primo • Nicho: Marketing</cite>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section class="section problem-section" aria-labelledby="problem-title">
+    <div class="container">
+      <header class="section-header">
+        <h2 id="problem-title" class="section-title">A verdade que ninguém te conta sobre <span class="highlight">ganhar dinheiro online</span></h2>
+      </header>
+
+      <div class="problem-grid" style="display: grid; grid-template-columns: 1fr; gap: var(--space-6);">
+        <article class="problem-card card card-hover card-bordered" style="padding: var(--space-6);">
+          <div class="problem-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-error-light); color: var(--color-error); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">🎭</div>
+          <h3 class="problem-title" style="font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-2);">Síndrome do Impostor</h3>
+          <p class="problem-text" style="line-height: var(--leading-relaxed);">Você acha que precisa ser "famoso" ou "especialista" pra vender. <strong>Mentira.</strong> Você só precisa de um método validado.</p>
+        </article>
+        <article class="problem-card card card-hover card-bordered" style="padding: var(--space-6);">
+          <div class="problem-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-error-light); color: var(--color-error); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">💸</div>
+          <h3 class="problem-title" style="font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-2);">Gastando Errado</h3>
+          <p class="problem-text" style="line-height: var(--leading-relaxed);">Tráfego pago sem funil = queimar dinheiro. 97% dos iniciantes erram aqui e desistem achando que "não funciona".</p>
+        </article>
+        <article class="problem-card card card-hover card-bordered" style="padding: var(--space-6);">
+          <div class="problem-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-error_light); color: var(--color-error); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">🔄</div>
+          <h3 class="problem-title" style="font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-2);">Inconsistência</h3>
+          <p class="problem-text" style="line-height: var(--leading-relaxed);">Faz um lançamento, para, espera meses. Riqueza vem de <strong>sistema repetível</strong>, não de sorte ou viral aleatório.</p>
+        </article>
+        <article class="problem-card card card-hover card-bordered" style="padding: var(--space-6);">
+          <div class="problem-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-error-light); color: var(--color-error); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">📚</div>
+          <h3 class="problem-title" style="font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-2);">Informação sem Implementação</h3>
+          <p class="problem-text" style="line-height: var(--leading-relaxed);">Você já comprou 10 cursos, assiste YouTube, mas não executa. Falta <strong>roteiro passo a passo + comunidade</strong> pra te puxar.</p>
+        </article>
+      </div>
+
+      <div class="problem-pivot" style="text-align: center; margin-top: var(--space-10); padding: var(--space-8); background: var(--color-primary-light); border: 1px solid var(--color-primary-border); border-radius: var(--radius-2xl);">
+        <p class="problem-pivot-text" style="font-size: var(--text-xl); font-weight: var(--font-medium); color: var(--color-primary); max-width: 600px; margin: 0 auto;"><strong>E se existisse um caminho validado por 50.000+ pessoas?</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution Section -->
+  <section id="como-funciona" class="section solution-section" aria-labelledby="solution-title">
+    <div class="container">
+      <header class="section-header">
+        <span class="section-badge">MÉTODO EXCLUSIVO</span>
+        <h2 id="solution-title" class="section-title">O <span class="highlight">Método CAD</span> — Criar, Atrair, Duplicar</h2>
+        <p class="section-subtitle">A mesma estrutura que gerou <strong>R$ 1B+ em lançamentos</strong> adaptada para quem está começando do zero.</p>
+      </header>
+
+      <div class="solution-steps" style="display: grid; grid-template-columns: 1fr; gap: var(--space-8);">
+        <article class="solution-step card card-hover" style="padding: var(--space-8); position: relative;">
+          <span class="step-number" style="position: absolute; top: var(--space-4); right: var(--space-4); width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: var(--font-extrabold); font-size: var(--text-lg); border: 2px solid var(--color-primary-border);">01</span>
+          <div class="step-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">🎯</div>
+          <h3 class="step-title">CRIAR — Produto Irresistível em 48h</h3>
+          <ul class="step-list" style="list-style: none; display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3);">
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Escolha de nicho lucrativo (matriz de validação)</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Estrutura de conteúdo que vende sozinha</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Gravação profissional apenas com celular</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Precificação psicológica (R$ 97 → R$ 2.997)</li>
+          </ul>
+        </article>
+
+        <article class="solution-step card card-hover" style="padding: var(--space-8); position: relative;">
+          <span class="step-number" style="position: absolute; top: var(--space-4); right: var(--space-4); width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: var(--font-extrabold); font-size: var(--text-lg); border: 2px solid var(--color-primary-border);">02</span>
+          <div class="step-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">🧲</div>
+          <h3 class="step-title">ATRAIR — Audiência Qualificada Sem Gastar Fortuna</h3>
+          <ul class="step-list" style="list-style: none; display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3);">
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Orgânico estratégico (Instagram + YouTube + TikTok)</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Tráfego pago SÓ DEPOIS de validar (ROAS 5x+)</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Funil de aplicação que filtra curiosos</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Automação de WhatsApp que converte enquanto dorme</li>
+          </ul>
+        </article>
+
+        <article class="solution-step card card-hover" style="padding: var(--space-8); position: relative;">
+          <span class="step-number" style="position: absolute; top: var(--space-4); right: var(--space-4); width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: var(--font-extrabold); font-size: var(--text-lg); border: 2px solid var(--color-primary-border);">03</span>
+          <div class="step-icon" style="width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-primary_light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4);">📈</div>
+          <h3 class="step-title">DUPLICAR — Escala Previsível (6→7→8 dígitos)</h3>
+          <ul class="step-list" style="list-style: none; display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3);">
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Sistema de afiliados que trazem vendas grátis</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Esteira de produtos (ordem de valor → ticket 3x)</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Gestão de time: copy, tráfego, suporte, produto</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px;">✓</span> Métricas semanais: CAC, LTV, Churn, ROAS</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="mechanism-diagram" style="margin-top: var(--space-12); text-align: center;">
+        <div style="background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-xl); padding: var(--space-8); max-width: 800px; margin: 0 auto;">
+          <p style="color: var(--color-text-secondary); font-style: italic;">📊 Diagrama visual do fluxo CAD — Criar → Atrair → Duplicar (adicione seu SVG aqui)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deliverables Section -->
+  <section class="section deliverables-section" aria-labelledby="deliverables-title">
+    <div class="container">
+      <header class="section-header">
+        <h2 id="deliverables-title" class="section-title">Tudo o que você leva <span class="highlight">HOJE</span></h2>
+      </header>
+
+      <div class="deliverables-grid" style="display: grid; grid-template-columns: 1fr; gap: var(--space-6);">
+        <article class="deliverable-card card card-hover" style="padding: var(--space-8); position: relative; display: flex; flex-direction: column;">
+          <span class="deliverable-badge deliverable-main badge badge-primary" style="position: absolute; top: var(--space-4); right: var(--space-4);">PRINCIPAL</span>
+          <h3 class="deliverable-title">Curso Completo: Método CAD</h3>
+          <p class="deliverable-meta">48 aulas • 12h de conteúdo • Acesso vitalício • Atualizações inclusas</p>
+          <ul class="deliverable-items" style="list-style: none; display: flex; flex-direction: column; gap: var(--space-2); flex: 1; margin: var(--space-4) 0;">
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0;">→</span> Módulo 1: Fundamentos do Infoproduto Lucrativo</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0;">→</span> Módulo 2: Criação Rápida (Gravação + Edição)</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0;">→</span> Módulo 3: Funis de Venda Automatizados</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0;">→</span> Módulo 4: Tráfego Orgânico + Pago Validado</li>
+            <li style="display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed);"><span style="color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0;">→</span> Módulo 5: Escala e Gestão de Negócio Digital</li>
+          </ul>
+          <span class="deliverable-value" style="font-size: var(--text-base); font-weight: var(--font-bold); color: var(--color-primary);">Valor: R$ 2.997</span>
+        </article>
+
+        <article class="deliverable-card card card-hover" style="padding: var(--space-8); position: relative; display: flex; flex-direction: column;">
+          <span class="deliverable-badge deliverable-bonus badge badge-accent" style="position: absolute; top: var(--space-4); right: var(--space-4);">BÔNUS 1</span>
+          <h3 class="deliverable-title">Pack de Scripts de Vendas (WhatsApp + VSL)</h3>
+          <p class="deliverable-meta">Copie e cole os mesmos scripts que geraram R$ 10M+ em vendas</p>
+          <span class="deliverable-value" style="font-size: var(--text-base); font-weight: var(--font-bold); color: var(--color-primary);">Valor: R$ 997</span>
+        </article>
+
+        <article class="deliverable-card card card-hover" style="padding: var(--space-8); position: relative; display: flex; flex-direction: column;">
+          <span class="deliverable-badge deliverable-bonus badge badge-accent" style="position: absolute; top: var(--space-4); right: var(--space-4);">BÔNUS 2</span>
+          <h3 class="deliverable-title">Comunidade Fechada no Discord (1 ano)</h3>
+          <p class="deliverable-meta">Networking, dúvidas respondidas pelo time, parceiros de lançamento</p>
+          <span class="deliverable-value" style="font-size: var(--text-base); font-weight: var(--font-bold); color: var(--color-primary);">Valor: R$ 1.997/ano</span>
+        </article>
+
+        <article class="deliverable-card card card-hover" style="padding: var(--space-8); position: relative; display: flex; flex-direction: column;">
+          <span class="deliverable-badge deliverable-bonus badge badge-accent" style="position: absolute; top: var(--space-4); right: var(--space-4);">BÔNUS 3</span>
+          <h3 class="deliverable-title">Modelos Prontos: Páginas, E-mails, Anúncios</h3>
+          <p class="deliverable-meta">Templates Figma + Copy pronta — só trocar seu nome e publicar</p>
+          <span class="deliverable-value" style="font-size: var(--text-base); font-weight: var(--font-bold); color: var(--color-primary);">Valor: R$ 1.497</span>
+        </article>
+
+        <article class="deliverable-card card card-hover card-accent" style="padding: var(--space-8); position: relative; display: flex; flex-direction: column; border-color: var(--color-accent-border);">
+          <span class="deliverable-badge deliverable-urgency badge badge-urgency" style="position: absolute; top: var(--space-4); right: var(--space-4);">⚡ SÓ HOJE</span>
+          <h3 class="deliverable-title">Mentoria em Grupo Mensal (6 meses)</h3>
+          <p class="deliverable-meta">Encontros ao vivo com especialistas + revisão de funis + networking avançado</p>
+          <span class="deliverable-value" style="font-size: var(--text-base); font-weight: var(--font-bold); color: var(--color-accent);">Valor: R$ 6.000</span>
+        </article>
+      </div>
+
+      <div class="value-stack" style="margin-top: var(--space-12); padding: var(--space-8); background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-2xl); text-align: center;">
+        <div class="value-row" style="display: flex; align-items: baseline; justify-content: center; gap: var(--space-8); flex-wrap: wrap; margin-bottom: var(--space-4);">
+          <div class="value-item" style="display: flex; flex-direction: column; gap: var(--space-1);">
+            <span class="value-label" style="font-size: var(--text-sm); color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: var(--tracking-wide);">Total de valor real</span>
+            <span class="value-amount" style="font-size: var(--text-3xl); font-weight: var(--font-extrabold); color: var(--color-text-primary);">R$ 13.488</span>
+          </div>
+          <span class="value-divider" style="font-size: var(--text-2xl); font-weight: var(--font-bold); color: var(--color-text-tertiary);">→</span>
+          <div class="value-item" style="display: flex; flex-direction: column; gap: var(--space-1);">
+            <span class="value-label" style="font-size: var(--text-sm); color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: var(--tracking-wide);">Seu investimento hoje</span>
+            <span class="value-amount highlight" style="font-size: var(--text-3xl); font-weight: var(--font-extrabold); color: var(--color-accent);">R$ 997</span>
+            <span class="value-installment" style="font-size: var(--text-sm); color: var(--color-text-tertiary);">ou 12x de R$ 97</span>
+          </div>
+        </div>
+        <div class="value-savings" style="font-size: var(--text-lg); font-weight: var(--font-semibold); color: var(--color-success);">💰 Economia de <strong>R$ 12.491</strong> (92% OFF)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof Section -->
+  <section class="section social-proof-section" aria-labelledby="social-proof-title">
+    <div class="container">
+      <header class="section-header">
+        <h2 id="social-proof-title" class="section-title">Resultados <span class="highlight">reais</span> de alunos <span class="highlight">reais</span></h2>
+      </header>
+
+      <div class="cases-grid" style="display: grid; grid-template-columns: 1fr; gap: var(--space-6);">
+        <article class="case-card card card-hover card-bordered" style="padding: var(--space-8); text-align: center;">
+          <div class="case-result" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-accent); line-height: var(--leading-tight);">R$ 84.000</div>
+          <div class="case-time" style="font-size: var(--text-lg); font-weight: var(--font-medium); color: var(--color-primary); margin-bottom: var(--space-2);">em 7 dias</div>
+          <p class="case-desc" style="font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-4);">Primeiro lançamento — nicho emagrecimento</p>
+          <cite class="case-author" style="font-size: var(--text-xs); color: var(--color-text-tertiary); font-style: italic;">Maria L. • Aluna Fórmula</cite>
+        </article>
+        <article class="case-card card card-hover card-bordered" style="padding: var(--space-8); text-align: center;">
+          <div class="case-result" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-accent); line-height: var(--leading-tight);">R$ 320.000</div>
+          <div class="case-time" style="font-size: var(--text-lg); font-weight: var(--font-medium); color: var(--color-primary); margin-bottom: var(--space-2);">em 30 dias</div>
+          <p class="case-desc" style="font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-4);">Escala com afiliados — nicho marketing digital</p>
+          <cite class="case-author" style="font-size: var(--text-xs); color: var(--color-text-tertiary); font-style: italic;">Pedro K. • Comunidade Primo</cite>
+        </article>
+        <article class="case-card card card-hover card-bordered" style="padding: var(--space-8); text-align: center;">
+          <div class="case-result" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-accent); line-height: var(--leading-tight);">R$ 1.2M</div>
+          <div class="case-time" style="font-size: var(--text-lg); font-weight: var(--font-medium); color: var(--color-primary); margin-bottom: var(--space-2);">em 12 meses</div>
+          <p class="case-desc" style="font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-4);">Esteira completa de produtos — nicho empresarial</p>
+          <cite class="case-author" style="font-size: var(--text-xs); color: var(--color-text-tertiary); font-style: italic;">Roberta M. • Mentoria Avançada</cite>
+        </article>
+      </div>
+
+      <div class="social-counter" style="display: grid; grid-template-columns: 1fr; gap: var(--space-6); margin-top: var(--space-12); padding: var(--space-8); background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-2xl); text-align: center;">
+        <div class="counter-item">
+          <span class="counter-number" data-count="50000" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-text-primary); line-height: var(--leading-tight);">50.000+</span>
+          <div class="counter-label" style="font-size: var(--text-sm); color: var(--color-text-tertiary); margin-top: var(--space-1);">Alunos ativos</div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-number" data-count="1000000000" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-text-primary); line-height: var(--leading-tight);">R$ 1B+</span>
+          <div class="counter-label" style="font-size: var(--text-sm); color: var(--color-text-tertiary); margin-top: var(--space-1);">Em faturamento alunos</div>
+        </div>
+        <div class="counter-item">
+          <span class="counter-number" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-text-primary); line-height: var(--leading-tight);">4.8</span>
+          <div class="counter-label" style="font-size: var(--text-sm); color: var(--color-text-tertiary); margin-top: var(--space-1);">NPS médio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq-section" aria-labelledby="faq-title">
+    <div class="container">
+      <header class="section-header">
+        <h2 id="faq-title" class="section-title">Suas dúvidas, <span class="highlight">respondidas direto</span></h2>
+      </header>
+
+      <div class="faq-list" style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-4);">
+        <details class="faq-item card card-bordered" style="border-radius: var(--radius-lg); overflow: hidden;">
+          <summary class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4);">
+            "Funciona pra quem nunca vendeu nada online?"
+            <span class="faq-icon" style="flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast);" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer" style="padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed);">
+            <p style="margin-bottom: var(--space-3);"><strong>Sim.</strong> 60% dos nossos alunos nunca tinham feito uma venda. O método assume zero conhecimento técnico:</p>
+            <ul style="margin: var(--space-3) 0; padding-left: var(--space-6);">
+              <li style="margin-bottom: var(--space-2);">Como gravar aula com celular</li>
+              <li style="margin-bottom: var(--space-2);">Como subir na Hotmart/Kiwify/Eduzz</li>
+              <li style="margin-bottom: var(--space-2);">Como criar página de vendas (templates prontos)</li>
+              <li style="margin-bottom: var(--space-2);">Como fazer primeira venda orgânica</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-item card card-bordered" style="border-radius: var(--radius-lg); overflow: hidden;">
+          <summary class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4);">
+            "Preciso aparecer no vídeo / mostrar o rosto?"
+            <span class="faq-icon" style="flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast);" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer" style="padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed);">
+            <p><strong>Não.</strong> Temos alunos 100% "faceless" (sem rosto) faturando 6 dígitos. O método ensina ambas as estratégias: com rosto (autoridade pessoal) e sem rosto (autoridade de método).</p>
+          </div>
+        </details>
+
+        <details class="faq-item card card-bordered" style="border-radius: var(--radius-lg); overflow: hidden;">
+          <summary class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4);">
+            "Quanto vou gastar com tráfego pago?"
+            <span class="faq-icon" style="flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast);" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer" style="padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed);">
+            <p><strong>Zero no início.</strong> O módulo 3 ensina tráfego orgânico validado. Só recomendo tráfego pago DEPOIS que você validou o produto e funil — e mesmo assim, começamos com R$ 30/dia. ROAS médio dos alunos: 5x.</p>
+          </div>
+        </details>
+
+        <details class="faq-item card card-bordered" style="border-radius: var(--radius-lg); overflow: hidden;">
+          <summary class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4);">
+            "Não tenho tempo. Quantas horas por semana?"
+            <span class="faq-icon" style="flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast);" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer" style="padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed);">
+            <p><strong>5-10 horas/semana.</strong> O curso é auto-guiado. Você faz no seu ritmo. Muitos alunos trabalham CLT e constroem à noite/fds. O sistema é feito pra isso.</p>
+          </div>
+        </details>
+
+        <details class="faq-item card card-bordered" style="border-radius: var(--radius-lg); overflow: hidden;">
+          <summary class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4);">
+            "E se eu não gostar? Tem garantia?"
+            <span class="faq-icon" style="flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast);" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer" style="padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed);">
+            <p><strong>Garantia incondicional de 7 dias.</strong> Se não gostar, devolvemos 100%. Sem perguntas, sem burocracia. Risco zero pra você.</p>
+            <p class="faq-guarantee-badge" style="display: inline-flex; align-items: center; gap: var(--space-1); margin-top: var(--space-3); padding: var(--space-2) var(--space-3); background: var(--color-success-light); color: var(--color-success); border-radius: var(--radius-md); font-size: var(--text-xs); font-weight: var(--font-medium);">🔒 Garantia Hotmart/Kiwify/Eduzz — processada em 24h</p>
+          </div>
+        </details>
+
+        <details class="faq-item card card-bordered" style="border-radius: var(--radius-lg); overflow: hidden;">
+          <summary class="faq-question" style="width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4);">
+            "Qual a diferença pro Fórmula de Lançamento / Outros cursos?"
+            <span class="faq-icon" style="flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast);" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer" style="padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed);">
+            <p><strong>Fórmula = metodologia de lançamento (o "como lançar").</strong> CAD = ecossistema completo (produto + funil + tráfego + escala + gestão + comunidade).</p>
+            <p>Muitos alunos fazem os DOIS: Fórmula pra aprender lançar, CAD pra construir negócio sustentável.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guarantee Section -->
+  <section class="section guarantee-section" style="background: var(--color-bg-secondary);" aria-labelledby="guarantee-title">
+    <div class="container">
+      <div class="guarantee-card" style="max-width: 600px; margin: 0 auto; text-align: center; padding: var(--space-10); border-radius: var(--radius-2xl); border-color: var(--color-primary-border); background: linear-gradient(180deg, var(--color-primary-light) 0%, var(--color-bg) 100%); box-shadow: var(--shadow-3);">
+        <div class="guarantee-icon" style="width: 80px; height: 80px; border-radius: var(--radius-full); background: var(--color-primary); color: var(--color-neutral-0); display: inline-flex; align-items: center; justify-content: center; font-size: 2rem; margin-bottom: var(--space-6); box-shadow: 0 0 20px oklch(0.52 0.19 250 / 0.3);">🛡️</div>
+        <h2 id="guarantee-title" class="guarantee-title" style="font-size: var(--text-3xl); font-weight: var(--font-bold); margin-bottom: var(--space-4);">Sua decisão é <span class="highlight" style="background: linear-gradient(135deg, var(--color-primary), var(--color-blue-400)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">sem risco</span></h2>
+        <p class="guarantee-text" style="font-size: var(--text-lg); color: var(--color-text-secondary); line-height: var(--leading-relaxed); margin-bottom: var(--space-8);">Você tem <strong>7 dias</strong> pra acessar todo o conteúdo, entrar na comunidade, baixar os templates, assistir as aulas. Se não achar que vale <strong>10x o investimento</strong>, só manda um e-mail e devolvemos <strong>cada centavo</strong>. Sem letras miúdas.</p>
+        <div class="guarantee-badges" style="display: flex; justify-content: center; gap: var(--space-4); flex-wrap: wrap;">
+          <div class="guarantee-badge" style="width: 64px; height: 64px; border-radius: var(--radius-lg); background: var(--color-bg); border: 1px solid var(--color-border); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-1);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+          <div class="guarantee-badge" style="width: 64px; height: 64px; border-radius: var(--radius-lg); background: var(--color-bg); border: 1px solid var(--color-border); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-1);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="guarantee-badge" style="width: 64px; height: 64px; border-radius: var(--radius-lg); background: var(--color-bg); border: 1px solid var(--color-border); display: flex; align-items: center; justify_content: center; box-shadow: var(--shadow-1);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section id="formulario" class="section cta-final-section" style="background: var(--color-primary); color: var(--color-neutral-0);" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-final-card" style="max-width: 600px; margin: 0 auto; text-align: center; padding: var(--space-10);">
+        <h2 id="cta-title" class="cta-final-title" style="font-size: var(--text-4xl); font-weight: var(--font-extrabold); line-height: var(--leading-tight); margin-bottom: var(--space-4);">Pronto pra <span class="highlight" style="background: linear-gradient(135deg, var(--color-amber-400), var(--color-amber-200)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">começar sua jornada</span>?</h2>
+        <p class="cta-final-text" style="font-size: var(--text-lg); opacity: 0.9; line-height: var(--leading-relaxed); margin-bottom: var(--space-8);">Mais de <strong>50.000 alunos</strong> já deram o primeiro passo. O próximo case de sucesso pode ser o seu.</p>
+
+        <a href="https://pay.hotmart.com/SEU_LINK_AQUI" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-xl btn-block" style="max-width: 400px; margin: 0 auto var(--space-6);" data-cta="final-primary">
+          <span class="btn-icon" aria-hidden="true">🚀</span>
+          <span class="btn-text">QUERO ACESSAR AGORA — R$ 997</span>
+          <span class="btn-sub" style="display: block; font-size: var(--text-xs); font-weight: var(--font-normal); opacity: 0.9; margin-top: 2px;">ou 12x de R$ 97 • Garantia 7 dias • Acesso imediato</span>
+        </a>
+
+        <p class="cta-final-trust" style="font-size: var(--text-sm); opacity: 0.8; display: flex; align-items: center; justify-content: center; gap: var(--space-4); flex-wrap: wrap;">
+          <span>🔒 Checkout seguro Hotmart</span>
+          <span>📱 Acesso imediato</span>
+          <span>💬 Suporte no WhatsApp</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-minimal" style="padding: var(--space-10) 0; border-top: 1px solid var(--color-border); background: var(--color-bg);" role="contentinfo">
+    <div class="container">
+      <nav class="footer-links" style="display: flex; justify-content: center; gap: var(--space-6); margin-bottom: var(--space-4); flex-wrap: wrap;" aria-label="Links do rodapé">
+        <a href="/termos" style="font-size: var(--text-sm); color: var(--color-text-tertiary); transition: color var(--transition-fast);">Termos de Uso</a>
+        <a href="/privacidade" style="font-size: var(--text-sm); color: var(--color-text-tertiary); transition: color var(--transition-fast);">Política de Privacidade</a>
+        <a href="/contato" style="font-size: var(--text-sm); color: var(--color-text-tertiary); transition: color var(--transition-fast);">Suporte</a>
+      </nav>
+      <p class="footer-copyright" style="font-size: var(--text-sm); color: var(--color-text-tertiary); text-align:

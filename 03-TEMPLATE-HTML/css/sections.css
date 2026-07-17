@@ -1,0 +1,295 @@
+/* ==========================================================================
+   BLUE CONVERSION DESIGN SYSTEM — Sections
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. SECTION BASE
+   -------------------------------------------------------------------------- */
+
+.section {
+  padding: var(--space-section-y) 0;
+  position: relative;
+}
+@media (min-width: 1024px) { .section { padding: var(--space-20) 0; } }
+
+.section-alt { background: var(--color-bg-secondary); }
+
+/* Section Header */
+.section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto var(--space-12);
+}
+@media (min-width: 640px) { .section-header { text-align: left; margin-left: 0; } }
+
+.section-badge { margin-bottom: var(--space-4); display: inline-block; }
+
+.section-title {
+  font-size: var(--text-4xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+.section-title .highlight {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-blue-400));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-subtitle {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+}
+
+.section-divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  border-radius: var(--radius-full);
+  margin: var(--space-6) auto 0;
+}
+@media (min-width: 640px) { .section-divider { margin-left: 0; margin-right: auto; } }
+
+/* --------------------------------------------------------------------------
+   2. GRID SYSTEM
+   -------------------------------------------------------------------------- */
+
+.grid { display: grid; gap: var(--space-container); }
+.grid-cols-1 { grid-template-columns: 1fr; }
+.grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: 768px) {
+  .grid-cols-2, .grid-cols-3, .grid-cols-4 { grid-template-columns: 1fr; }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .grid-cols-3, .grid-cols-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* --------------------------------------------------------------------------
+   3. HERO SECTION
+   -------------------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  padding: var(--space-20) 0 var(--space-16);
+  overflow: hidden;
+}
+@media (min-width: 1024px) { .hero { padding: var(--space-24) 0 var(--space-16); } }
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 0%, var(--color-primary-light) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 80% 100%, var(--color-accent-light) 0%, transparent 50%);
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero-content { position: relative; z-index: 1; max-width: 800px; margin: 0 auto; text-align: center; }
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-bg);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-2);
+}
+
+.hero-headline {
+  font-size: var(--text-6xl);
+  font-weight: var(--font-extrabold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-6);
+}
+@media (max-width: 768px) { .hero-headline { font-size: var(--text-4xl); } }
+@media (min-width: 1024px) { .hero-headline { font-size: var(--text-7xl); } }
+
+.hero-headline .highlight { background: linear-gradient(135deg, var(--color-primary), var(--color-blue-400)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.hero-headline .strike { text-decoration: line-through; color: var(--color-text-tertiary); position: relative; }
+.hero-headline .strike::after { content: ""; position: absolute; bottom: 0.3em; left: 0; right: 0; height: 2px; background: var(--color-text-tertiary); }
+.hero-headline .correction { color: var(--color-accent); font-weight: var(--font-extrabold); }
+
+.hero-subheadline { font-size: var(--text-xl); line-height: var(--leading-relaxed); color: var(--color-text-secondary); max-width: 60ch; margin: 0 auto var(--space-8); }
+
+.hero-proof { display: flex; justify-content: center; gap: var(--space-8); margin-bottom: var(--space-10); flex-wrap: wrap; }
+@media (min-width: 640px) { .hero-proof { gap: var(--space-10); } }
+.hero-proof-item { text-align: center; }
+.hero-proof-number { font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-text-primary); line-height: var(--leading-tight); }
+.hero-proof-label { font-size: var(--text-sm); color: var(--color-text-secondary); margin-top: var(--space-1); }
+
+.hero-cta-group { display: flex; justify-content: center; gap: var(--space-4); flex-wrap: wrap; margin-bottom: var(--space-6); }
+@media (max-width: 768px) { .hero-cta-group { flex-direction: column; align-items: center; } .hero-cta-group .btn { width: 100%; max-width: 320px; } }
+
+.hero-guarantee { display: inline-flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm); color: var(--color-text-tertiary); flex-wrap: wrap; justify-content: center; }
+.hero-guarantee-item { display: flex; align-items: center; gap: var(--space-1); }
+
+/* --------------------------------------------------------------------------
+   4. AUTHORITY / PROOF SECTION
+   -------------------------------------------------------------------------- */
+
+.authority-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-8); }
+@media (min-width: 1024px) { .authority-grid { grid-template-columns: 1fr 1fr; } }
+
+.authority-main { padding: var(--space-8); }
+.authority-image { position: relative; width: 120px; height: 120px; border-radius: var(--radius-full); background: var(--color-primary-light); display: flex; align-items: center; justify-content: center; font-size: 3rem; color: var(--color-primary); margin: 0 auto var(--space-4); }
+.authority-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); margin-bottom: var(--space-4); }
+
+.authority-proof-cards { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+@media (min-width: 768px) { .authority-proof-cards { grid-template-columns: repeat(3, 1fr); } }
+
+.proof-card { padding: var(--space-6); }
+.proof-avatar { width: 48px; height: 48px; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-weight: var(--font-bold); flex-shrink: 0; }
+.proof-text { font-size: var(--text-sm); line-height: var(--leading-relaxed); margin-bottom: var(--space-2); }
+.proof-author { font-size: var(--text-xs); color: var(--color-text-tertiary); }
+
+/* --------------------------------------------------------------------------
+   5. PROBLEM SECTION
+   -------------------------------------------------------------------------- */
+
+.problem-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
+@media (min-width: 768px) { .problem-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .problem-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.problem-card { padding: var(--space-6); text-align: left; }
+.problem-icon { width: 56px; height: 56px; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4); background: var(--color-error-light); color: var(--color-error); }
+.problem-title { font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-2); color: var(--color-text-primary); }
+.problem-text { line-height: var(--leading-relaxed); }
+
+.problem-pivot { text-align: center; margin-top: var(--space-10); padding: var(--space-8); background: var(--color-primary-light); border: 1px solid var(--color-primary-border); border-radius: var(--radius-2xl); }
+.problem-pivot-text { font-size: var(--text-xl); font-weight: var(--font-medium); color: var(--color-primary); max-width: 600px; margin: 0 auto; }
+
+/* --------------------------------------------------------------------------
+   6. SOLUTION / METHOD SECTION
+   -------------------------------------------------------------------------- */
+
+.solution-steps { display: grid; grid-template-columns: 1fr; gap: var(--space-8); }
+@media (min-width: 768px) { .solution-steps { grid-template-columns: repeat(3, 1fr); } }
+
+.solution-step { padding: var(--space-8); position: relative; }
+.step-number { position: absolute; top: var(--space-4); right: var(--space-4); width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: var(--font-extrabold); font-size: var(--text-lg); border: 2px solid var(--color-primary-border); }
+.step-icon { width: 56px; height: 56px; border-radius: var(--radius-xl); background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: var(--space-4); }
+.step-title { font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-3); }
+.step-list { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
+.step-list li { display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed); font-size: var(--text-sm); color: var(--color-text-secondary); }
+.step-list li::before { content: "✓"; color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; margin-top: 2px; }
+
+.mechanism-diagram { margin-top: var(--space-12); text-align: center; }
+.mechanism-diagram img { max-width: 100%; height: auto; border-radius: var(--radius-xl); box-shadow: var(--shadow-3); border: 1px solid var(--color-border); }
+
+/* --------------------------------------------------------------------------
+   7. DELIVERABLES / VALUE STACK SECTION
+   -------------------------------------------------------------------------- */
+
+.deliverables-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
+@media (min-width: 768px) { .deliverables-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .deliverables-grid { grid-template-columns: repeat(5, 1fr); } }
+
+.deliverable-card { padding: var(--space-8); position: relative; display: flex; flex-direction: column; }
+.deliverable-badge { position: absolute; top: var(--space-4); right: var(--space-4); }
+.deliverable-title { font-size: var(--text-xl); font-weight: var(--font-semibold); margin: var(--space-4) 0 var(--space-2); }
+.deliverable-meta { font-size: var(--text-sm); color: var(--color-text-tertiary); margin-bottom: var(--space-4); }
+.deliverable-items { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); flex: 1; margin: var(--space-4) 0; }
+.deliverable-items li { display: flex; align-items: flex-start; gap: var(--space-2); line-height: var(--leading-relaxed); font-size: var(--text-sm); color: var(--color-text-secondary); }
+.deliverable-items li::before { content: "→"; color: var(--color-primary); font-weight: var(--font-bold); flex-shrink: 0; }
+.deliverable-value { font-size: var(--text-base); font-weight: var(--font-bold); color: var(--color-primary); }
+
+/* --------------------------------------------------------------------------
+   8. SOCIAL PROOF / CASES SECTION
+   -------------------------------------------------------------------------- */
+
+.cases-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
+@media (min-width: 768px) { .cases-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.case-card { padding: var(--space-8); text-align: center; }
+.case-result { font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-accent); line-height: var(--leading-tight); }
+.case-time { font-size: var(--text-lg); font-weight: var(--font-medium); color: var(--color-primary); margin-bottom: var(--space-2); }
+.case-desc { font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-4); }
+.case-author { font-size: var(--text-xs); color: var(--color-text-tertiary); font-style: italic; }
+
+.social-counter { display: grid; grid-template-columns: 1fr; gap: var(--space-6); margin-top: var(--space-12); padding: var(--space-8); background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-2xl); text-align: center; }
+@media (min-width: 768px) { .social-counter { grid-template-columns: repeat(3, 1fr); } }
+.counter-item .counter-number { font-size: var(--text-4xl); font-weight: var(--font-extrabold); color: var(--color-text-primary); line-height: var(--leading-tight); }
+.counter-item .counter-label { font-size: var(--text-sm); color: var(--color-text-tertiary); margin-top: var(--space-1); }
+
+/* --------------------------------------------------------------------------
+   9. FAQ SECTION
+   -------------------------------------------------------------------------- */
+
+.faq-list { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-4); }
+.faq-item { border-radius: var(--radius-lg); overflow: hidden; }
+.faq-question { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: var(--space-5) var(--space-6); background: transparent; border: none; text-align: left; font-family: inherit; font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-text-primary); cursor: pointer; gap: var(--space-4); }
+.faq-icon { flex-shrink: 0; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; color: var(--color-text-tertiary); transition: transform var(--transition-fast); }
+.faq-item[open] .faq-icon { transform: rotate(45deg); }
+.faq-answer { padding: 0 var(--space-6) var(--space-6); line-height: var(--leading-relaxed); color: var(--color-text-secondary); animation: faq-open var(--duration-normal) var(--ease-out); }
+@keyframes faq-open { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+.faq-answer ul { margin: var(--space-3) 0; padding-left: var(--space-6); }
+.faq-answer li { margin-bottom: var(--space-2); }
+.faq-answer .badge { margin-left: var(--space-2); }
+.faq-guarantee-badge { display: inline-flex; align-items: center; gap: var(--space-1); margin-top: var(--space-3); padding: var(--space-2) var(--space-3); background: var(--color-success-light); color: var(--color-success); border-radius: var(--radius-md); font-size: var(--text-xs); font-weight: var(--font-medium); }
+
+/* --------------------------------------------------------------------------
+   10. GUARANTEE SECTION
+   -------------------------------------------------------------------------- */
+
+.guarantee-section { background: var(--color-bg-secondary); }
+.guarantee-card { max-width: 600px; margin: 0 auto; text-align: center; padding: var(--space-10); border-radius: var(--radius-2xl); border-color: var(--color-primary-border); background: linear-gradient(180deg, var(--color-primary-light) 0%, var(--color-bg) 100%); box-shadow: var(--shadow-3); }
+.guarantee-icon { width: 80px; height: 80px; border-radius: var(--radius-full); background: var(--color-primary); color: var(--color-text-inverse); display: inline-flex; align-items: center; justify-content: center; font-size: 2rem; margin-bottom: var(--space-6); box-shadow: var(--glow-primary); }
+.guarantee-title { font-size: var(--text-3xl); font-weight: var(--font-bold); margin-bottom: var(--space-4); }
+.guarantee-text { font-size: var(--text-lg); color: var(--color-text-secondary); line-height: var(--leading-relaxed); margin-bottom: var(--space-8); }
+.guarantee-badges { display: flex; justify-content: center; gap: var(--space-4); flex-wrap: wrap; }
+.guarantee-badge { width: 64px; height: 64px; border-radius: var(--radius-lg); background: var(--color-bg); border: 1px solid var(--color-border); display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-1); transition: all var(--transition-fast); }
+.guarantee-badge:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.guarantee-badge img, .guarantee-badge svg { max-width: 36px; max-height: 36px; }
+
+/* --------------------------------------------------------------------------
+   11. FINAL CTA SECTION
+   -------------------------------------------------------------------------- */
+
+.cta-final-section { background: var(--color-primary); color: var(--color-text-inverse); }
+.cta-final-card { max-width: 600px; margin: 0 auto; text-align: center; padding: var(--space-10); }
+.cta-final-title { font-size: var(--text-4xl); font-weight: var(--font-extrabold); line-height: var(--leading-tight); margin-bottom: var(--space-4); }
+.cta-final-text { font-size: var(--text-lg); opacity: 0.9; line-height: var(--leading-relaxed); margin-bottom: var(--space-8); }
+.cta-final-btn { max-width: 400px; margin: 0 auto var(--space-6); }
+.cta-final-trust { font-size: var(--text-sm); opacity: 0.8; display: flex; align-items: center; justify-content: center; gap: var(--space-4); flex-wrap: wrap; }
+
+/* --------------------------------------------------------------------------
+   12. FOOTER MINIMAL
+   -------------------------------------------------------------------------- */
+
+.footer-minimal { padding: var(--space-10) 0; border-top: 1px solid var(--color-border); background: var(--color-bg); }
+.footer-links { display: flex; justify-content: center; gap: var(--space-6); margin-bottom: var(--space-4); flex-wrap: wrap; }
+.footer-links a { font-size: var(--text-sm); color: var(--color-text-tertiary); transition: color var(--transition-fast); }
+.footer-links a:hover { color: var(--color-primary); }
+.footer-copyright { font-size: var(--text-sm); color: var(--color-text-tertiary); text-align: center; margin-bottom: var(--space-2); }
+.footer-disclaimer { font-size: var(--text-xs); color: var(--color-text-tertiary); text-align: center; max-width: 600px; margin: 0 auto; line-height: var(--leading-relaxed); }
+.footer-disclaimer strong { color: var(--color-text-secondary); }
+
+/* --------------------------------------------------------------------------
+   13. PRINT STYLES
+   -------------------------------------------------------------------------- */
+
+@media print {
+  .hero, .section:not(.guarantee-section), .btn, .footer-minimal { display: none !important; }
+  body { font-size: 12pt; line-height: 1.5; color: #000; background: #fff; }
+  .container { max-width: 100%; padding: 0; }
+  a { text-decoration: none; color: #000; }
+  .card { border: 1px solid #ccc; box-shadow: none; break-inside: avoid; }
+}
